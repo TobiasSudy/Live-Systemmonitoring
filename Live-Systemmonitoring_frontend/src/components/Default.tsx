@@ -46,7 +46,7 @@ const Def = () => {
 
             }
         };
-        setSocket(ws);
+        setSocket(wsRef.current);
 
         return () => ws.close();
     },[]);
